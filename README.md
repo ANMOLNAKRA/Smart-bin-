@@ -89,7 +89,7 @@ MobileNetV2 is selected because of its computational efficiency and ability to e
 | Loss Function | Categorical Crossentropy |
 | Optimizer | Adam |
 
-## 🔬 Training Methodology
+##  Training Methodology
 
 The model is trained using a two-stage transfer learning approach.
 
